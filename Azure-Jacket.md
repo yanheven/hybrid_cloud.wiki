@@ -75,7 +75,7 @@
 |plug|Plug virtual interface to vm
 |unplug|Unplug virtual interface from vm
 
-# Key Feature Design(COPY from aws, very similar)
+# Key Feature Design(COPY from aws jacket, very similar)
 
 ## Spawn VM from image
 
