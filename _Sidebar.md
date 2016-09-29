@@ -33,6 +33,7 @@
  - [[Hybrid Cloud with multi Availability Zone|Hybrid Cloud with multi Availability Zone]]
 - Solution Design
  - [[AWS Jacket | AWS Jacket]]
+ - [[Azure Jacket | Azure Jacket]]
  - [[vCloud Jacket | vCloud Jacket]]
  - [[FS Gateway | FS Gateway]]
  - [[Cloud Scaling | Cloud Scaling]]
