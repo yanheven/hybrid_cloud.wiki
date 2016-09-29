@@ -39,16 +39,20 @@
 
 |Azure API|Describe|
 |:--|:--
-|create_node|Create a new EC2 node
-|destroy_node|Destroy a new EC2 node
-|attach_volume|Attach a volume to a EC2 node
+|list_nodes|List all nodes
+|create_node|Create a new node
+|destroy_node|Destroy a new node
+|reboot_node|Reboot a node
+|list images|Lists all images
+|list sizes|Lists all sizes
+|attach_volume|Attach a volume to a node
 |list_volumes|Query volumes
-|detach_volume|Detach a volume from a EC2 node
+|detach_volume|Detach a volume from a node
 |get_task_info|Query a task info
 |ex_delete_network_interface|Delete a network interface
-|ex_stop_node|Stop a EC2 node
-|ex_start_node|Start a EC2 node
-|reboot_node|Reboot a EC2 node
+|ex_stop_node|Stop a node
+|ex_start_node|Start a node
+
 
 #### ITF-BAI : Volume APIs
 
@@ -59,7 +63,7 @@
 |list_volumes|List all volumes
 |destroy_volume|Destroy a volume
 |create_volume_snapshot|Create snapshot from volume
-|list_snapshots|List all snapshots
+|list_volume_snapshots|List snapshots for a storage volume.
 |destroy_volume_snapshot|destroy snapshot from volume
 
 
