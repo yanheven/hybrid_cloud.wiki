@@ -1,7 +1,7 @@
 # Architecture Design
 
 ## Layer 0
-![](https://github.com/Hybrid-Cloud/hybrid_cloud/blob/wiki-img/doc/source/jacket/images/Azure-jacket.PNG)
+![](https://github.com/yanheven/hybrid_cloud/blob/master/doc/source/jacket/images/Azure-jacket.PNG)
 ### Modules Description
 - Azure-compute-driver:
  - Abstracts the Azure provider cloud APIs and services through Apache libcloud, providing nova driver computing APIs.
@@ -19,7 +19,7 @@
 **ITF-AWI :** Use Apache Libcloud unified interface call standard Azure provider APIs
 
 ## Layer 1
-![](https://github.com/Hybrid-Cloud/hybrid_cloud/blob/wiki-img/doc/source/jacket/images/lay1-azure.PNG)
+![](https://github.com/yanheven/hybrid_cloud/blob/master/doc/source/jacket/images/lay1-azure.PNG)
 ### Modules Description
 - Nova-driver:
  - Nova compute driver implements for Azure.
