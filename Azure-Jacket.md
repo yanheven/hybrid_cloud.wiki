@@ -16,7 +16,7 @@
 
 **ITF-HAI :** Plug vif, unplug vif and get vifs for instance
 
-**ITF-AWI :** Use Apache Libcloud unified interface call standard Azure provider APIs
+**ITF-AZI :** Use Apache Libcloud unified interface call standard Azure provider APIs
 
 ## Layer 1
 ![](https://github.com/yanheven/hybrid_cloud/blob/master/doc/source/jacket/images/Azure-jacket.PNG)
@@ -35,7 +35,7 @@
 
 ### Interfaces Description
 
-#### ITF-NDI : Compute APIs
+#### ITF-NAI : Compute APIs
 
 |Azure API|Describe|
 |:--|:--
@@ -50,7 +50,7 @@
 |ex_start_node|Start a EC2 node
 |reboot_node|Reboot a EC2 node
 
-#### ITF-BDI : Volume APIs
+#### ITF-BAI : Volume APIs
 
 |Azure API|Describe|
 |:--|:--
